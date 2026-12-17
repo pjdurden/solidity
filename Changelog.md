@@ -15,6 +15,7 @@ Compiler Features:
 * Yul Optimizer: Shorten the default step sequence of the experimental SSA CFG pipeline, which reduces gas usage and compilation time.
 
 Bugfixes:
+* Yul: Escape the name in the "Unknown data object" error so that names that are not valid UTF-8 no longer make Standard JSON output fail with "Error writing output JSON".
 * Yul IR Code Generation: Fix missing dirty bits cleanup for unchecked signed integer division.
 * Yul IR Code Generation: Clear dirty upper bits in storage array indices to prevent accessing the wrong element or reverting on a valid index.
 
